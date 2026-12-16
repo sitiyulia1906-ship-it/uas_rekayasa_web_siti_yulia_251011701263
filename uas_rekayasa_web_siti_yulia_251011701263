@@ -1,0 +1,11 @@
+# Wasmer WCGI configuration for Laravel public directory
+[dependencies]
+"phpix/phpix-83-32bit" = "=0.3.1"
+
+[[command]]
+name = "script"
+runner = "wcgi"
+module = "phpix/phpix-83-32bit:phpix"
+
+[command.annotations.wcgi]
+command = "php -S 0.0.0.0:8080 -t public"
